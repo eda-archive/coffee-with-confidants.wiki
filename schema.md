@@ -35,7 +35,7 @@
 `updated_at` | datetime | not null
 * `host_id` references `confidants`
 * index on `[:host_id, start_time], unique: true`
-## `concerns`
+## `conflations`
 **column name** | **data type** | **details**
 :-|:-:|:-
 `id` | integer| not null, primary key
