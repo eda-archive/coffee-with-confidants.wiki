@@ -19,10 +19,10 @@
 `is_host` | boolean | not null
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
-* `location_id` references `conurbations`
 * index on `username, unique: true`
 * index on `email, unique: true`
 * index on `session_token, unique: true`
+* `location_id` references `conurbations`
 ## `confabs`
 **column name** | **data type** | **details**
 :-|:-:|:-
@@ -33,8 +33,8 @@
 `start_time` | datetime | not null, indexed
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
-* `host_id` references `confidants`
 * index on `[:host_id, start_time], unique: true`
+* `host_id` references `confidants`
 ## `conflations`
 **column name** | **data type** | **details**
 :-|:-:|:-
@@ -43,7 +43,7 @@
 `confab_id` | integer | not null, indexed, foreign key
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
+* index on `[:confab_id, :attendee_id], unique: true`
 * `attendee_id` references `confidants`
 * `confab_id` references `confabs`
-* index on `[:confab_id, :attendee_id], unique: true`
 
