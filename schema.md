@@ -34,7 +34,7 @@
 `end_time` | datetime | not null, indexed
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
-* index on `[:host_id, start_time], unique: true`
+* index on `[:host_id, :start_time], unique: true`
 * `host_id` references `confidants`
 ## `conflations`
 **column name** | **data type** | **details**
