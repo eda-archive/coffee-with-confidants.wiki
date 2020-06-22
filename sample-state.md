@@ -59,11 +59,14 @@
             }
         },
         ui: {
-            loading: true/false
+            loading: true/false,
+            ...
         },
         errors: {
             login: ["That username and password combination could not be found. Please try again!"],
-            signup: ["You have entered an invalid username, an invalid password, or both. Please try again!"]
+            signup: ["You have entered an invalid username, an invalid password, or both. Please try again!"],
+            timeOverlap: ["You cannot create a confab during another confab. Please try again!"],
+            ...
         }
         session: { currentUserId: 12357 }
     }
