@@ -22,6 +22,7 @@
 * index on `username, unique: true`
 * index on `email, unique: true`
 * index on `session_token, unique: true`
+* index on `location_id`
 * `location_id` references `conurbations`
 ## `confabs`
 **column name** | **data type** | **details**
@@ -35,6 +36,8 @@
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 * index on `[:host_id, :start_time], unique: true`
+* index on `start_time`
+* index on `end_time`
 * `host_id` references `confidants`
 ## `conflations`
 **column name** | **data type** | **details**
