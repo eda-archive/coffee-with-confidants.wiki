@@ -69,5 +69,5 @@
         timeOverlap: ["You cannot create a confab that takes place during another confab. Please try again!"],
         ...
     }
-    session: { currentUserId: 12357 }
+    session: { ccId: 12357 }
 }```
