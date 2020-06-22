@@ -31,6 +31,7 @@
 `description` | text | not null
 `max_capacity` | integer | not null
 `start_time` | datetime | not null, indexed
+`end_time` | datetime | not null, indexed
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 * index on `[:host_id, start_time], unique: true`
