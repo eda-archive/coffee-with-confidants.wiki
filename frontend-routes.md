@@ -20,6 +20,11 @@ The below routes, housed in `Contraption`, confer the generated content in betwe
   - `CoffeeScheduleEvent`
 - `/create_confab`
   - `ConfabForm`
+- `/profile`
+  - `ConfidantPage`
+- `/profile/history`
+  - `ConfidantPage`
+  - `CoffeeScheduleEvent`
 - `/about`
   - (No rendered components)
 - `/terms`
