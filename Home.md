@@ -4,5 +4,5 @@ Welcome to the CoffeeWithConfidants wiki!
  * MVP List
  * [Schema](https://github.com/AEDGitHub/CoffeeWithConfidants/wiki/schema)
  * [Sample State](https://github.com/AEDGitHub/CoffeeWithConfidants/wiki/sample-state)
- * [Frontend routes and components](https://github.com/AEDGitHub/CoffeeWithConfidants/wiki/frontend-routes)
- * [Backend routes](https://github.com/AEDGitHub/CoffeeWithConfidants/wiki/backend-routes)
+ * [Frontend Routes and Components](https://github.com/AEDGitHub/CoffeeWithConfidants/wiki/frontend-routes)
+ * [Backend Routes](https://github.com/AEDGitHub/CoffeeWithConfidants/wiki/backend-routes)
