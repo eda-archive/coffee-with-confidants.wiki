@@ -16,7 +16,7 @@ The below routes, housed in `Contraption`, confer the generated content in betwe
 - `/coffee_times`
   - `CoffeeSchedule`
     - `CoffeeScheduleEvent`
-- `/coffee_times/:confabId
+- `/coffee_times/:confabId`
   - `CoffeeScheduleEvent`
 - `/create_confab`
   - `ConfabForm`
