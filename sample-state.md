@@ -16,45 +16,45 @@
                     id: 309,
                     username: "hunter12",
                     email: "hunter12_best_name_ever@fakemail.com",
-                    location_id: 1,
-                    is_host: true
+                    locationId: 1,
+                    isHost: true
                 },
                 8675: {
                     id: 8675,
                     username: "12hunter",
                     email: "actual_best_name_ever@fakemail.com",
-                    location_id: 2,
-                    is_host: false
+                    locationId: 2,
+                    isHost: false
                 }, ...
             },
             confabs: {
                 17: {
                     id: 17,
-                    host_id: 309,
+                    hostId: 309,
                     description: "Wake up, get up, get out there!",
-                    max_capacity: 3,
-                    start_time: 2020-07-02 18:00:00,
-                    end_time: 2020-07-02 20:00:00
+                    maxCapacity: 3,
+                    startTime: 2020-07-02 18:00:00,
+                    endTime: 2020-07-02 20:00:00
                 },
                 38: {
                     id: 38,
-                    host_id: 762,
+                    hostId: 762,
                     description: "Use your mind, not your heart, to brew the coffee.",
-                    max_capacity: 6,
-                    start_time: 2020-08-11 18:00:00,
-                    end_time: 2020-08-11 20:00:00
+                    maxCapacity: 6,
+                    startTime: 2020-08-11 18:00:00,
+                    endTime: 2020-08-11 20:00:00
                 }, ...
             },
             conflations: {
                 416: {
                     id: 416,
-                    attendee_id: 4963,
-                    confab_id: 17
+                    attendeeId: 4963,
+                    confabId: 17
                 },
                 235: {
                     id: 235,
-                    attendee_id: 4963,
-                    confab_id: 38
+                    attendeeId: 4963,
+                    confabId: 38
                 }, ...
             }
         },
