@@ -17,7 +17,7 @@ The below routes, housed in `Contraption`, confer the generated content in betwe
   - `CoffeeSchedule`
     - `CoffeeScheduleEvent`
 - `/coffee_times/:confabId`
-  - `CoffeeScheduleEvent`
+  - `CoffeeEventDetail`
 - `/create_confab`
   - `ConfabForm`
 - `/profile`
@@ -25,9 +25,11 @@ The below routes, housed in `Contraption`, confer the generated content in betwe
 - `/profile/history`
   - `ConfidantPage`
   - `CoffeeScheduleEvent`
+
+The below routes are functional components housed in the footer for minor content changes there.
 - `/about`
-  - (No rendered components)
+  - `About`
 - `/terms`
-  - (No rendered components)
+  - `Terms`
 - `/privacy`
-  - (No rendered components)
+  - `Privacy`
